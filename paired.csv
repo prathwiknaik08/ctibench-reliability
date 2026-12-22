@@ -1,0 +1,12 @@
+task,comparison,n,first_only_correct,second_only_correct,first_minus_second_pp,p_unadjusted
+mcq,3 votes vs GPT4,2192,103,108,-0.2281,0.783109
+mcq,4 votes vs GPT4,1557,24,26,-0.1285,0.887725
+mcq,5 votes vs GPT4,990,0,0,0.0,1
+rcm,3 votes vs GPT4,862,15,13,0.232,0.850554
+rcm,4 votes vs GPT4,699,4,3,0.1431,1
+rcm,5 votes vs GPT4,342,0,0,0.0,1
+rcm,Gemini vs Llama70B all,1000,80,124,-4.4,0.002522
+rcm,Gemini vs Llama70B shared valid,923,80,71,0.9751,0.515163
+rcm-2021,3 votes vs GPT4,856,23,19,0.4673,0.643969
+rcm-2021,4 votes vs GPT4,685,7,4,0.438,0.548828
+rcm-2021,5 votes vs GPT4,386,0,0,0.0,1
